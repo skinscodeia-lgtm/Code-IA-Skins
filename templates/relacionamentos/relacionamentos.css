@@ -25,3 +25,14 @@
 .cia-rel .cr-controls a:hover {background:#f3e4eb}
 .cia-rel .cr-post:first-child .cr-prev,.cia-rel .cr-post:last-child .cr-next {display:none}
 .cia-rel .cr-track > br,.cia-rel .cr-post > br,.cia-rel > br,.cia-rel .cr-copy > br,.cia-rel .cr-controls > br {display:none}
+
+/* Controles do álbum: cada figura adicionada entra na rolagem nativa. */
+.cia-rel {position:relative}
+.cia-rel figure.cr-post {margin:0;padding:0;border:0}
+.cia-rel figcaption.cr-copy {display:block;text-align:left}
+.cia-rel .cr-foot {min-height:54px}
+.cia-rel .cr-track::scroll-button(*) {position:absolute;bottom:8px;width:38px;height:38px;padding:0;border:1px solid #d8c7cf;border-radius:50%;background:#fffaf7;color:#693b53;font:24px/1 Arial,sans-serif;cursor:pointer}
+.cia-rel .cr-track::scroll-button(left) {content:"‹" / "Personagem anterior";right:62px}
+.cia-rel .cr-track::scroll-button(right) {content:"›" / "Próximo personagem";right:16px}
+.cia-rel .cr-track::scroll-button(*):disabled {opacity:.35;cursor:default}
+.cia-rel .cr-track::scroll-button(*):focus-visible {outline:2px solid #984268}
