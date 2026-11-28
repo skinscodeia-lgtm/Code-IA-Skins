@@ -29,3 +29,5 @@
 .cia-rel .cr-track::scroll-button(*):focus-visible {outline:3px solid #007ac3}
 @supports selector(::scroll-button(right)) { .cia-rel .cr-track {scrollbar-width:none} }
 .cia-rel > br,.cia-rel .cr-track > br,.cia-rel .cr-post > br,.cia-rel .cr-photo > br {display:none}
+
+.cia-rel img.cr-avatar {display:block;object-fit:cover;object-position:center;padding:0;margin:0;max-width:none;max-height:none}
