@@ -7,7 +7,7 @@
   margin: 24px auto;
   padding: 212px 47px 15px 78px;
   border: 3px solid #ebddc2;
-  background: #090e20 url("teias.svg") center top / 100% auto repeat-y;
+  background: #090e20 url("seda.webp") center top / 100% auto repeat-y;
   color: #eeeaf0;
   font: normal 17px/1.65 Georgia, "Times New Roman", serif;
   text-align: left;
@@ -19,7 +19,17 @@
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background: url("moldura.webp") left top / 100% auto no-repeat;
+  background: url("coroa.webp") left top / 100% auto no-repeat;
+}
+/* The column begins at the cut in the engraved crown (350 × 554 / 505). */
+.codeia-cidade::after {
+  content: "";
+  position: absolute;
+  inset: 383.96px auto 0 0;
+  width: 66.92px;
+  z-index: -1;
+  pointer-events: none;
+  background: url("coluna.webp") left top / 100% 548.52px repeat-y;
 }
 .codeia-cidade .cidade-titulo {
   margin: 0;
