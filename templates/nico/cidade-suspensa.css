@@ -1,0 +1,57 @@
+.codeia-cidade {
+  box-sizing: border-box;
+  position: relative;
+  isolation: isolate;
+  width: 560px;
+  min-width: 560px;
+  margin: 24px auto;
+  padding: 212px 47px 15px 78px;
+  border: 3px solid #ebddc2;
+  background: #090e20 url("teias.svg") center top / 100% auto repeat-y;
+  color: #eeeaf0;
+  font: normal 17px/1.65 Georgia, "Times New Roman", serif;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.codeia-cidade::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: url("moldura.webp") left top / 100% auto no-repeat;
+}
+.codeia-cidade .cidade-titulo {
+  margin: 0;
+  color: #f4e5cc;
+  font: italic 54px/1.02 Georgia, serif;
+  letter-spacing: -2px;
+}
+.codeia-cidade .cidade-subtitulo {
+  margin: 12px 0 24px;
+  color: #ecdcc5;
+  font: italic 18px/1.45 Georgia, serif;
+}
+.codeia-cidade .cidade-subtitulo::before {
+  content: "";
+  display: block;
+  width: 160px;
+  height: 9px;
+  margin: 0 0 10px;
+  background: radial-gradient(circle, #ecdcc5 0 3px, transparent 3.6px) center / 9px 9px no-repeat,
+    linear-gradient(to right,transparent,#ecdcc5,transparent) center / 100% 1px no-repeat;
+}
+.codeia-cidade .cidade-texto { margin-left: 12px; }
+.codeia-cidade .cidade-texto p { margin: 0 0 .85em; font: inherit; color: inherit; }
+.codeia-cidade .cidade-texto b { color: var(--fala, #f5deae); font-weight: bold; }
+.codeia-cidade .cidade-texto i { color: var(--pensamento, #d9b8eb); font-style: italic; }
+.codeia-cidade .cidade-texto f { color: var(--outros, #a2d6ed); }
+.codeia-cidade .cidade-rodape { margin: 32px -47px 0 -78px; text-align: center; }
+.codeia-cidade .cidade-rodape::before {
+  content: "";
+  display: block;
+  height: 96px;
+  margin: 0 auto 6px;
+  background: url("aranha.webp") center / auto 100% no-repeat;
+}
+.codeia-cidade .cidade-rodape a { color: #d5c7b5; font: 11px/1.4 Georgia, serif; letter-spacing: .1em; text-decoration: none; }
