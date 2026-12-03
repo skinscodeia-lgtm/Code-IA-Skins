@@ -16,8 +16,8 @@
 .codeia-cidade::before {
   content: "";
   position: absolute;
-  inset: 0;
-  z-index: -1;
+  top: 0; right: 0; bottom: 0; left: 0;
+  z-index: 0;
   pointer-events: none;
   background: url("coroa.webp") left top / 100% auto no-repeat;
 }
@@ -25,9 +25,9 @@
 .codeia-cidade::after {
   content: "";
   position: absolute;
-  inset: 383.96px auto 0 0;
+  top: 383.96px; left: 0; bottom: 0;
   width: 66.92px;
-  z-index: -1;
+  z-index: 0;
   pointer-events: none;
   background: url("coluna.webp") left top / 100% 548.52px repeat-y;
 }
@@ -65,3 +65,4 @@
   background: url("aranha.webp") center / auto 100% no-repeat;
 }
 .codeia-cidade .cidade-rodape a { color: #d5c7b5; font: 11px/1.4 Georgia, serif; letter-spacing: .1em; text-decoration: none; }
+.codeia-cidade > div { position: relative; z-index: 1; }
