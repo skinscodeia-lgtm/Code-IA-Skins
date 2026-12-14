@@ -1,0 +1,82 @@
+/* Fille d'Éros · Code-IA | Licenças das fontes em Pinyon.txt e Cormorant.txt */
+@font-face{font-family:ErRose;src:url(script.woff) format("woff");font-display:swap}
+@font-face{font-family:ErPeau;src:url(italic.woff) format("woff");font-style:italic;font-display:swap}
+.cie26,.cie26 *{box-sizing:border-box}
+.cie26{width:100%;max-width:680px;margin:22px auto;container-type:inline-size;position:relative;isolation:isolate;text-align:center;line-height:normal;white-space:normal;letter-spacing:normal;text-transform:none;overflow-wrap:anywhere}
+.cie26 .er-folio{position:relative;isolation:isolate;overflow:hidden;display:flow-root;color:#fff0df}
+.cie26 .er-title,.cie26 .er-sub{position:relative;text-align:center;text-wrap:balance}
+.cie26 .er-title{font:italic 400 12.9cqw/1.04 ErPeau,Georgia,serif;letter-spacing:-.05em;color:#ffced6}
+.cie26 .er-sub{font:italic 400 clamp(16px,3.5cqw,24px)/1.2 ErPeau,Georgia,serif;color:inherit;letter-spacing:normal}
+.cie26 .er-story,.cie26 .er-story p{font:normal 400 clamp(15px,2.58cqw,17.5px)/1.62 Georgia,"Times New Roman",serif;color:inherit;letter-spacing:0;word-spacing:normal;text-align:justify;hyphens:auto;text-indent:0;white-space:normal}
+.cie26 .er-story{position:relative;display:flow-root}
+.cie26 .er-story p{padding:0;border:none;margin:0 0 .9em}
+.cie26 .er-story p:last-child{margin-bottom:0}
+.cie26 .er-story b,.cie26 .er-story f,.cie26 .er-story i{font:italic 400 1em/1.6 Georgia,serif;color:var(--fala)}
+.cie26 .er-story i{color:var(--pensamento)}
+.cie26 .er-story f{color:var(--outros)}
+.cie26 .er-story:not(.er-tail)>p:first-child:not(:has(>b:first-child,>i:first-child,>f:first-child))::first-letter{font:italic 400 4em/.77 ErPeau,Georgia,serif;float:left;margin:.065em .12em 0 0;color:var(--fala)}
+.cie26 .er-by{display:block;position:absolute;left:36%;width:28%;bottom:3.2cqw;text-align:center;line-height:12px;z-index:3}
+.cie26 .er-by a{font:normal 400 clamp(8px,1.42cqw,10px)/1.5 Georgia,serif!important;letter-spacing:.32em;text-transform:uppercase;text-decoration:none!important;color:#ffe2c6!important;text-shadow:0 1px 3px #180409}
+.cie26 .er-folio:before,.cie26 .er-first:before,.cie26 .er-second:before{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none}
+.cie26.er-mirror .er-folio:before{border-image:url(fleur.webp) 636 1 410 fill/62.11cqw .09766cqw 40.04cqw/0 stretch round}
+.cie26.er-mirror .er-folio{min-height:130cqw;padding:15cqw 0 26cqw;display:flex;flex-direction:column;justify-content:center;text-shadow:0 1px 3px #180306,0 0 6px #1f0507;background:#210a0e}
+.cie26.er-mirror .er-title{margin:0 12%}
+.cie26.er-mirror .er-sub{margin:2% 17% 0}
+.cie26.er-mirror .er-story{margin:0 15.4%;padding:1cqw 0}
+.cie26.er-mirror .er-story:before{content:"";position:absolute;inset:-2cqw -2.6cqw;background:radial-gradient(ellipse,#19080ace 18%,#21080e77 57%,transparent 73%);z-index:-1}
+.cie26 .er-star{display:block;color:#ffe4ec;font:normal 3.4cqw/1 Georgia,serif;margin:2.4cqw auto;animation:erTwinkle 4s infinite ease-in-out}
+.cie26.er-velvet .er-folio:before{border-image:url(vel.webp) 587 1 404 fill/57.324cqw .09766cqw 39.454cqw/0 stretch round}
+.cie26.er-velvet .er-folio{min-height:117cqw;padding:11cqw 0 41cqw;background:#250003;text-shadow:0 1px 4px #200001}
+.cie26.er-velvet .er-title{width:51%;margin-left:12%;font:400 13.6cqw/.94 ErRose,ErPeau,serif;letter-spacing:0;color:#ff91ab;transform:rotate(-5deg)}
+.cie26.er-velvet .er-title span{display:block;margin-left:25%}
+.cie26.er-velvet .er-sub{margin:5cqw 23% 3cqw 13%;color:#ffcbd9}
+.cie26.er-velvet .er-story{margin:0 16.8% 0 15.4%}
+.cie26.er-velvet .er-story:before{content:"";float:right;width:4.4cqw;height:9cqw}
+.cie26.er-velvet .er-by{bottom:2.9cqw}
+.cie26.er-letter .er-folio{color:#501329;background:#450718}
+.cie26.er-letter .er-first,.cie26.er-letter .er-second{position:relative;display:flow-root}
+.cie26.er-letter .er-first:before{border-image:url(apres.webp) 551 1 711 fill/53.81cqw .09766cqw 0/0 stretch round}
+.cie26.er-letter .er-first{min-height:76cqw;padding:0 0 3cqw}
+.cie26.er-letter .er-heading{min-height:51.2cqw;padding:12.3cqw 13% 15cqw 21%;display:flex;flex-direction:column;align-items:center}
+.cie26.er-letter .er-title{width:100%;font:400 10.3cqw/1.1 ErRose,serif;letter-spacing:-.015em;color:#610e2a}
+.cie26.er-letter .er-sub{margin:2cqw 0 0;color:#481324}
+.cie26.er-letter .er-story{margin:0 14.8% 0 18.5%}
+.cie26.er-letter .er-second:before{border-image:url(apres.webp) 958 1 422 fill/13cqw .09766cqw 41.21cqw/0 stretch round}
+.cie26.er-letter .er-second{min-height:65cqw;padding:14cqw 0 31cqw}
+.cie26.er-letter .er-second:after{content:"";position:absolute;inset:0 0 auto;height:13.2cqw;background:url(apres.webp) no-repeat center -80.38cqw/100% auto;z-index:-1}
+.cie26.er-letter .er-tail{margin:0 25% 0 13%}
+.cie26.er-letter .er-tail i{display:block;text-align:center;font:400 clamp(23px,4.6cqw,32px)/1.27 ErRose,serif}
+.cie26.er-letter .er-by{left:31%;bottom:17.5cqw}
+.cie26.er-letter .er-by a{color:#682339!important;text-shadow:none}
+.cie26 .er-flights,.cie26 .er-mist,.cie26 .er-light{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:1}
+.cie26 .er-flights:before,.cie26 .er-flights:after,.cie26 .er-drift:before,.cie26 .er-drift:after{content:"";display:block;position:absolute;width:6.6cqw;height:13.2cqw;left:3%;top:0;background:url(drift.webp) no-repeat left center/200% 100%;animation:erFall 14s linear infinite;animation-delay:-3s;filter:drop-shadow(0 2px 3px #12000c52)}
+.cie26 .er-flights:after{left:90%;animation-delay:-11s;width:6cqw;height:12cqw}
+.cie26 .er-drift:before{left:7%;animation-delay:-10s;width:4cqw;height:8cqw}
+.cie26 .er-drift:after{left:87%;animation-delay:-4s;width:4cqw;height:8cqw}
+.cie26.er-velvet .er-flights:before,.cie26.er-velvet .er-flights:after,.cie26.er-velvet .er-drift:before,.cie26.er-velvet .er-drift:after{background-position:right center;animation-duration:10s}
+.cie26 .er-light{background:linear-gradient(115deg,transparent 38%,#fff1d817 48%,#fff4e796 50%,transparent 57%) no-repeat 175% 0/280% 100%;animation:erGlide 7s ease infinite;mix-blend-mode:screen;mask-image:linear-gradient(90deg,black,transparent 18% 82%,black)}
+.cie26 .er-mist{background:url(mist.svg) right bottom/100% 100% no-repeat;mix-blend-mode:screen;animation:erBreathe 7s ease-in-out infinite;transform-origin:76% 78%;opacity:.7}
+@keyframes erTwinkle{50%{text-shadow:0 0 14px #fff,0 0 6px #ffd6d6;transform:scale(1.25)}}
+@keyframes erGlide{0%,30%{background-position:178% 0}90%,100%{background-position:-80% 0}}
+@keyframes erFall{0%{top:-4%;opacity:0;transform:translate(-2cqw,-100%) rotate(-10deg)}12%{opacity:.9}25%{transform:translate(2cqw,-60%) rotate(62deg)}52%{transform:translate(-2cqw,-30%) rotate(157deg)}77%{transform:translate(1.5cqw,-20%) rotate(280deg)}92%{opacity:.85}100%{top:104%;opacity:0;transform:translate(-2cqw,10%) rotate(355deg)}}
+@keyframes erBreathe{0%,100%{opacity:.4;transform:skewX(-1deg) scale(1)}47%{opacity:.95;transform:skewX(3deg) scale(1.06,1.08)}75%{transform:skewX(-2deg) scale(.97,1.03)}}
+.cie26.er-sign{max-width:498px;margin:12px auto}
+.cie26.er-sign .er-folio{min-height:33.333cqw;background:#1e070b url(sign.webp) center/100% 100% no-repeat;display:flex;flex-direction:column;justify-content:center;padding:5cqw 5% 6cqw 41.5%;border-radius:2px}
+.cie26.er-sign .er-title{font-size:8.4cqw;line-height:1.05;margin:0;color:#ffd2d9;transition:color .5s}
+.cie26.er-sign .er-sub{font:normal 400 clamp(10px,2.42cqw,13px)/1.35 Georgia,serif;color:#fee4e0;margin:1.7cqw 2% 0}
+.cie26.er-sign .er-portrait{background-image:var(--foto,none);background-size:cover;background-position:var(--cx,50%) var(--cy,50%);position:absolute;inset:0 60% 0 0;clip-path:polygon(0 48%,8% 30%,18% 17%,56% 0,76% 0,93% 12%,100% 33%,77% 80%,58% 100%,50% 99%,32% 73%,0 59%);filter:saturate(.89);transition:filter .6s}
+.cie26.er-sign .er-folio:hover .er-portrait{filter:saturate(1.2) brightness(1.12)}
+.cie26.er-sign .er-folio:hover .er-title{color:#ff9fb4}
+.cie26.er-sign .er-light{mask-image:linear-gradient(90deg,black 20%,transparent 53%)}
+.cie26.er-sign .er-by{position:static;width:100%;margin-top:3px}
+.cie26.er-sign .er-by a{color:#bf8995!important;font-size:8px!important}
+@container(max-width:450px){.cie26 .er-story,.cie26 .er-story p{text-align:left;line-height:1.5}.cie26.er-letter .er-sub{font-size:3.95cqw}.cie26.er-letter .er-heading{padding-top:11cqw}.cie26.er-velvet .er-sub{font-size:4cqw}.cie26.er-letter .er-tail{margin-right:22%}}
+@media(prefers-reduced-motion:reduce){.cie26 *,.cie26 *:before,.cie26 *:after{animation:none!important;transition:none!important}.cie26 .er-flights,.cie26 .er-light{display:none}}
+.cie26 .er-mist{z-index:0;mask-image:linear-gradient(90deg,#000 9%,#0002 23%,#0002 69%,#000 84%)}
+.cie26 .er-story,.cie26 .er-title,.cie26 .er-sub{z-index:1}
+.cie26.er-mirror .er-story:before{background:linear-gradient(90deg,transparent,#1c080bbb 7%,#1c080b75 28%,#1c080b75 72%,#1c080bbb 93%,transparent);mask-image:linear-gradient(transparent,#000 3%,#000 97%,transparent);inset:-4cqw -3.3cqw}
+.cie26.er-letter .er-tail{margin-right:27%}
+.cie26.er-letter .er-second{padding-bottom:36cqw}
+.cie26.er-velvet .er-title{margin-left:10%}
+.cie26.er-letter .er-heading{height:auto}
+@container(max-width:450px){.cie26.er-mirror .er-story{margin-inline:16%}.cie26.er-letter .er-tail{margin-right:25%}}
