@@ -18,18 +18,18 @@
   text-shadow:none; float:none; width:auto;
 }
 .cia-mori.cia-mori>br,.cia-mori.cia-mori>.mm-head>br {display:none}
-.cia-mori.cia-mori::before,.cia-mori.cia-mori::after {
+.cia-mori.cia-mori::before {
   content:"";position:relative;display:block;z-index:-1;pointer-events:none;
   width:100%;aspect-ratio:1024/566;background:var(--mm-arte) center top / 100% auto no-repeat;
 }
-.cia-mori.cia-mori::after {aspect-ratio:1024/426;background-position:center bottom;margin-top:1.5%}
+.cia-mori.cia-mori::after {content:none;display:none;background:none}
 .cia-mori .mm-frame.mm-frame {
   position:absolute;inset:0;z-index:1;pointer-events:none;box-shadow:inset 0 0 0 1px #a57e423f;
 }
 .cia-mori .mm-frame::before,.cia-mori .mm-frame::after {
-  content:"";position:absolute;top:30cqi;bottom:22cqi;left:3.6%;width:2.1cqi;
+  content:"";position:absolute;top:30cqi;bottom:52px;left:3.6%;width:2.1cqi;
   background:var(--mm-rail) center top/100% auto repeat-y;opacity:.7;
-  mask-image:linear-gradient(transparent,#000 24cqi,#000 calc(100% - 22cqi),transparent);
+  mask-image:linear-gradient(transparent,#000 24cqi,#000 calc(100% - 10cqi),transparent);
 }
 .cia-mori .mm-frame::after {left:auto;right:3.6%;transform:scaleX(-1)}
 .cia-mori .mm-head.mm-head {
@@ -70,10 +70,10 @@
 .cia-mori .mm-story a {color:var(--fala);text-decoration:underline}
 .cia-mori .mm-story::after {content:"";display:block;clear:both}
 .cia-mori.cia-mori a.mm-credit {
-  position:absolute; z-index:2; left:50%; transform:translateX(-50%);bottom:1.15cqi;
+  display:table; position:relative; z-index:2; margin:16px auto 0;
   font:400 10px/1.6 Georgia,serif!important;letter-spacing:3px;text-transform:uppercase;
   color:#e2d9be!important; text-shadow:0 1px 3px #000,0 0 6px #000; text-decoration:none!important;
-  white-space:nowrap;opacity:.77; padding:3px 7px;
+  white-space:nowrap;opacity:.77; padding:8px 7px 18px;
 }
 .cia-mori.cia-mori a.mm-credit:hover,.cia-mori.cia-mori a.mm-credit:focus-visible {opacity:1}
 @container estige (max-width:510px) {
@@ -81,7 +81,7 @@
   .cia-mori .mm-frame::before {left:2.5%}
   .cia-mori .mm-frame::after {right:2.5%}
   .cia-mori .mm-head::after {width:85%;margin:4.8cqi auto}
-  .cia-mori.cia-mori a.mm-credit {font-size:9px!important;bottom:0}
+  .cia-mori.cia-mori a.mm-credit {font-size:9px!important;padding:3px 7px 15px}
 }
 
 /* Tipos e ilustrações incorporadas */
