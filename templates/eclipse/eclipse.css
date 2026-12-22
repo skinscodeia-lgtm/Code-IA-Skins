@@ -16,16 +16,118 @@
 .cia-eclipse .ce-foto:after{inset:0;box-shadow:inset 0 0 18px #01041870;border:1px solid #fff7}
 .cia-eclipse .ce-foto img{display:block!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:cover!important;object-position:var(--foco,50% 50%)!important;border:0!important;outline:none!important;padding:0!important;margin:0!important;box-shadow:none!important;border-radius:50%!important;float:none!important}
 .cia-eclipse .ce-par{position:absolute;inset:0;pointer-events:none;filter:drop-shadow(0px 1px 1px #000b)}
+
+/* O mesmo ciclo de 90 poses move a pele e a máscara em sincronia. */
 .cia-eclipse .ce-par:before,.cia-eclipse .ce-par:after{
-  --pele:url("serpente.webp");content:"";position:absolute;inset:0 0 50%;
-  background:var(--serpente1,#eadcca) var(--pele) center/100% 100% no-repeat;
-  background-blend-mode:hard-light;-webkit-mask:var(--pele) center/100% 100% no-repeat;mask:var(--pele) center/100% 100% no-repeat;
-  transform-origin:50% 100%;animation:ce-serpente 26s linear infinite,ce-ondula 5s ease-in-out infinite alternate;
-  --inicio:-52deg;--fim:308deg;--raio:1;--espelho:1;transform:rotate(var(--inicio)) scale(var(--espelho),var(--raio))
+  --pele:url("ondas.webp");content:"";position:absolute;top:0;left:0;width:100%;height:56%;
+  background:var(--serpente1,#eadcca) var(--pele) 0 0/1000% 900% no-repeat;
+  background-blend-mode:hard-light;-webkit-mask:var(--pele) 0 0/1000% 900% no-repeat;mask:var(--pele) 0 0/1000% 900% no-repeat;
+  transform-origin:50% 89.285714%;animation:ce-orbita 21.6s cubic-bezier(.35,.255,.65,.745) infinite,ce-corpo 2.8s steps(1,end) infinite;
+  --inicio:-52deg;--sentido:1;--raio:1.018;--espelho:1.018;transform:rotate(var(--inicio)) scale(var(--espelho),var(--raio))
 }
-.cia-eclipse .ce-par:after{background-color:var(--serpente2,#142033);--inicio:206deg;--fim:-154deg;--raio:.87;--espelho:-.87;animation-duration:32s,4.3s;animation-delay:0s,-2s}
-@keyframes ce-serpente{from{transform:rotate(var(--inicio)) scale(var(--espelho),var(--raio))}to{transform:rotate(var(--fim)) scale(var(--espelho),var(--raio))}}
-@keyframes ce-ondula{from{scale:1 .975}to{scale:.976 1.026}}
+.cia-eclipse .ce-par:after{background-color:var(--serpente2,#142033);--inicio:206deg;--sentido:-1;--raio:.89;--espelho:-.89;animation-duration:25.2s,3.15s;animation-delay:0s,-1.19s}
+@keyframes ce-orbita{
+0%{transform:rotate(calc(var(--inicio) + 0deg * var(--sentido))) scale(var(--espelho),var(--raio))}
+16.66667%{transform:rotate(calc(var(--inicio) + 60deg * var(--sentido))) scale(var(--espelho),var(--raio))}
+33.33333%{transform:rotate(calc(var(--inicio) + 120deg * var(--sentido))) scale(var(--espelho),var(--raio))}
+50%{transform:rotate(calc(var(--inicio) + 180deg * var(--sentido))) scale(var(--espelho),var(--raio))}
+66.66667%{transform:rotate(calc(var(--inicio) + 240deg * var(--sentido))) scale(var(--espelho),var(--raio))}
+83.33333%{transform:rotate(calc(var(--inicio) + 300deg * var(--sentido))) scale(var(--espelho),var(--raio))}
+100%{transform:rotate(calc(var(--inicio) + 360deg * var(--sentido))) scale(var(--espelho),var(--raio))}
+}
+@keyframes ce-corpo{
+0%{background-position:0% 0%;-webkit-mask-position:0% 0%;mask-position:0% 0%}
+1.111111%{background-position:11.111111% 0%;-webkit-mask-position:11.111111% 0%;mask-position:11.111111% 0%}
+2.222222%{background-position:22.222222% 0%;-webkit-mask-position:22.222222% 0%;mask-position:22.222222% 0%}
+3.333333%{background-position:33.333333% 0%;-webkit-mask-position:33.333333% 0%;mask-position:33.333333% 0%}
+4.444444%{background-position:44.444444% 0%;-webkit-mask-position:44.444444% 0%;mask-position:44.444444% 0%}
+5.555556%{background-position:55.555556% 0%;-webkit-mask-position:55.555556% 0%;mask-position:55.555556% 0%}
+6.666667%{background-position:66.666667% 0%;-webkit-mask-position:66.666667% 0%;mask-position:66.666667% 0%}
+7.777778%{background-position:77.777778% 0%;-webkit-mask-position:77.777778% 0%;mask-position:77.777778% 0%}
+8.888889%{background-position:88.888889% 0%;-webkit-mask-position:88.888889% 0%;mask-position:88.888889% 0%}
+10%{background-position:100% 0%;-webkit-mask-position:100% 0%;mask-position:100% 0%}
+11.111111%{background-position:0% 12.5%;-webkit-mask-position:0% 12.5%;mask-position:0% 12.5%}
+12.222222%{background-position:11.111111% 12.5%;-webkit-mask-position:11.111111% 12.5%;mask-position:11.111111% 12.5%}
+13.333333%{background-position:22.222222% 12.5%;-webkit-mask-position:22.222222% 12.5%;mask-position:22.222222% 12.5%}
+14.444444%{background-position:33.333333% 12.5%;-webkit-mask-position:33.333333% 12.5%;mask-position:33.333333% 12.5%}
+15.555556%{background-position:44.444444% 12.5%;-webkit-mask-position:44.444444% 12.5%;mask-position:44.444444% 12.5%}
+16.666667%{background-position:55.555556% 12.5%;-webkit-mask-position:55.555556% 12.5%;mask-position:55.555556% 12.5%}
+17.777778%{background-position:66.666667% 12.5%;-webkit-mask-position:66.666667% 12.5%;mask-position:66.666667% 12.5%}
+18.888889%{background-position:77.777778% 12.5%;-webkit-mask-position:77.777778% 12.5%;mask-position:77.777778% 12.5%}
+20%{background-position:88.888889% 12.5%;-webkit-mask-position:88.888889% 12.5%;mask-position:88.888889% 12.5%}
+21.111111%{background-position:100% 12.5%;-webkit-mask-position:100% 12.5%;mask-position:100% 12.5%}
+22.222222%{background-position:0% 25%;-webkit-mask-position:0% 25%;mask-position:0% 25%}
+23.333333%{background-position:11.111111% 25%;-webkit-mask-position:11.111111% 25%;mask-position:11.111111% 25%}
+24.444444%{background-position:22.222222% 25%;-webkit-mask-position:22.222222% 25%;mask-position:22.222222% 25%}
+25.555556%{background-position:33.333333% 25%;-webkit-mask-position:33.333333% 25%;mask-position:33.333333% 25%}
+26.666667%{background-position:44.444444% 25%;-webkit-mask-position:44.444444% 25%;mask-position:44.444444% 25%}
+27.777778%{background-position:55.555556% 25%;-webkit-mask-position:55.555556% 25%;mask-position:55.555556% 25%}
+28.888889%{background-position:66.666667% 25%;-webkit-mask-position:66.666667% 25%;mask-position:66.666667% 25%}
+30%{background-position:77.777778% 25%;-webkit-mask-position:77.777778% 25%;mask-position:77.777778% 25%}
+31.111111%{background-position:88.888889% 25%;-webkit-mask-position:88.888889% 25%;mask-position:88.888889% 25%}
+32.222222%{background-position:100% 25%;-webkit-mask-position:100% 25%;mask-position:100% 25%}
+33.333333%{background-position:0% 37.5%;-webkit-mask-position:0% 37.5%;mask-position:0% 37.5%}
+34.444444%{background-position:11.111111% 37.5%;-webkit-mask-position:11.111111% 37.5%;mask-position:11.111111% 37.5%}
+35.555556%{background-position:22.222222% 37.5%;-webkit-mask-position:22.222222% 37.5%;mask-position:22.222222% 37.5%}
+36.666667%{background-position:33.333333% 37.5%;-webkit-mask-position:33.333333% 37.5%;mask-position:33.333333% 37.5%}
+37.777778%{background-position:44.444444% 37.5%;-webkit-mask-position:44.444444% 37.5%;mask-position:44.444444% 37.5%}
+38.888889%{background-position:55.555556% 37.5%;-webkit-mask-position:55.555556% 37.5%;mask-position:55.555556% 37.5%}
+40%{background-position:66.666667% 37.5%;-webkit-mask-position:66.666667% 37.5%;mask-position:66.666667% 37.5%}
+41.111111%{background-position:77.777778% 37.5%;-webkit-mask-position:77.777778% 37.5%;mask-position:77.777778% 37.5%}
+42.222222%{background-position:88.888889% 37.5%;-webkit-mask-position:88.888889% 37.5%;mask-position:88.888889% 37.5%}
+43.333333%{background-position:100% 37.5%;-webkit-mask-position:100% 37.5%;mask-position:100% 37.5%}
+44.444444%{background-position:0% 50%;-webkit-mask-position:0% 50%;mask-position:0% 50%}
+45.555556%{background-position:11.111111% 50%;-webkit-mask-position:11.111111% 50%;mask-position:11.111111% 50%}
+46.666667%{background-position:22.222222% 50%;-webkit-mask-position:22.222222% 50%;mask-position:22.222222% 50%}
+47.777778%{background-position:33.333333% 50%;-webkit-mask-position:33.333333% 50%;mask-position:33.333333% 50%}
+48.888889%{background-position:44.444444% 50%;-webkit-mask-position:44.444444% 50%;mask-position:44.444444% 50%}
+50%{background-position:55.555556% 50%;-webkit-mask-position:55.555556% 50%;mask-position:55.555556% 50%}
+51.111111%{background-position:66.666667% 50%;-webkit-mask-position:66.666667% 50%;mask-position:66.666667% 50%}
+52.222222%{background-position:77.777778% 50%;-webkit-mask-position:77.777778% 50%;mask-position:77.777778% 50%}
+53.333333%{background-position:88.888889% 50%;-webkit-mask-position:88.888889% 50%;mask-position:88.888889% 50%}
+54.444444%{background-position:100% 50%;-webkit-mask-position:100% 50%;mask-position:100% 50%}
+55.555556%{background-position:0% 62.5%;-webkit-mask-position:0% 62.5%;mask-position:0% 62.5%}
+56.666667%{background-position:11.111111% 62.5%;-webkit-mask-position:11.111111% 62.5%;mask-position:11.111111% 62.5%}
+57.777778%{background-position:22.222222% 62.5%;-webkit-mask-position:22.222222% 62.5%;mask-position:22.222222% 62.5%}
+58.888889%{background-position:33.333333% 62.5%;-webkit-mask-position:33.333333% 62.5%;mask-position:33.333333% 62.5%}
+60%{background-position:44.444444% 62.5%;-webkit-mask-position:44.444444% 62.5%;mask-position:44.444444% 62.5%}
+61.111111%{background-position:55.555556% 62.5%;-webkit-mask-position:55.555556% 62.5%;mask-position:55.555556% 62.5%}
+62.222222%{background-position:66.666667% 62.5%;-webkit-mask-position:66.666667% 62.5%;mask-position:66.666667% 62.5%}
+63.333333%{background-position:77.777778% 62.5%;-webkit-mask-position:77.777778% 62.5%;mask-position:77.777778% 62.5%}
+64.444444%{background-position:88.888889% 62.5%;-webkit-mask-position:88.888889% 62.5%;mask-position:88.888889% 62.5%}
+65.555556%{background-position:100% 62.5%;-webkit-mask-position:100% 62.5%;mask-position:100% 62.5%}
+66.666667%{background-position:0% 75%;-webkit-mask-position:0% 75%;mask-position:0% 75%}
+67.777778%{background-position:11.111111% 75%;-webkit-mask-position:11.111111% 75%;mask-position:11.111111% 75%}
+68.888889%{background-position:22.222222% 75%;-webkit-mask-position:22.222222% 75%;mask-position:22.222222% 75%}
+70%{background-position:33.333333% 75%;-webkit-mask-position:33.333333% 75%;mask-position:33.333333% 75%}
+71.111111%{background-position:44.444444% 75%;-webkit-mask-position:44.444444% 75%;mask-position:44.444444% 75%}
+72.222222%{background-position:55.555556% 75%;-webkit-mask-position:55.555556% 75%;mask-position:55.555556% 75%}
+73.333333%{background-position:66.666667% 75%;-webkit-mask-position:66.666667% 75%;mask-position:66.666667% 75%}
+74.444444%{background-position:77.777778% 75%;-webkit-mask-position:77.777778% 75%;mask-position:77.777778% 75%}
+75.555556%{background-position:88.888889% 75%;-webkit-mask-position:88.888889% 75%;mask-position:88.888889% 75%}
+76.666667%{background-position:100% 75%;-webkit-mask-position:100% 75%;mask-position:100% 75%}
+77.777778%{background-position:0% 87.5%;-webkit-mask-position:0% 87.5%;mask-position:0% 87.5%}
+78.888889%{background-position:11.111111% 87.5%;-webkit-mask-position:11.111111% 87.5%;mask-position:11.111111% 87.5%}
+80%{background-position:22.222222% 87.5%;-webkit-mask-position:22.222222% 87.5%;mask-position:22.222222% 87.5%}
+81.111111%{background-position:33.333333% 87.5%;-webkit-mask-position:33.333333% 87.5%;mask-position:33.333333% 87.5%}
+82.222222%{background-position:44.444444% 87.5%;-webkit-mask-position:44.444444% 87.5%;mask-position:44.444444% 87.5%}
+83.333333%{background-position:55.555556% 87.5%;-webkit-mask-position:55.555556% 87.5%;mask-position:55.555556% 87.5%}
+84.444444%{background-position:66.666667% 87.5%;-webkit-mask-position:66.666667% 87.5%;mask-position:66.666667% 87.5%}
+85.555556%{background-position:77.777778% 87.5%;-webkit-mask-position:77.777778% 87.5%;mask-position:77.777778% 87.5%}
+86.666667%{background-position:88.888889% 87.5%;-webkit-mask-position:88.888889% 87.5%;mask-position:88.888889% 87.5%}
+87.777778%{background-position:100% 87.5%;-webkit-mask-position:100% 87.5%;mask-position:100% 87.5%}
+88.888889%{background-position:0% 100%;-webkit-mask-position:0% 100%;mask-position:0% 100%}
+90%{background-position:11.111111% 100%;-webkit-mask-position:11.111111% 100%;mask-position:11.111111% 100%}
+91.111111%{background-position:22.222222% 100%;-webkit-mask-position:22.222222% 100%;mask-position:22.222222% 100%}
+92.222222%{background-position:33.333333% 100%;-webkit-mask-position:33.333333% 100%;mask-position:33.333333% 100%}
+93.333333%{background-position:44.444444% 100%;-webkit-mask-position:44.444444% 100%;mask-position:44.444444% 100%}
+94.444444%{background-position:55.555556% 100%;-webkit-mask-position:55.555556% 100%;mask-position:55.555556% 100%}
+95.555556%{background-position:66.666667% 100%;-webkit-mask-position:66.666667% 100%;mask-position:66.666667% 100%}
+96.666667%{background-position:77.777778% 100%;-webkit-mask-position:77.777778% 100%;mask-position:77.777778% 100%}
+97.777778%{background-position:88.888889% 100%;-webkit-mask-position:88.888889% 100%;mask-position:88.888889% 100%}
+98.888889%{background-position:100% 100%;-webkit-mask-position:100% 100%;mask-position:100% 100%}
+100%{background-position:0 0;-webkit-mask-position:0 0;mask-position:0 0}
+}
 .cia-eclipse .ce-texto{flex:0 0 55%;min-width:0;padding:7% 2% 3% 1%;text-align:center;overflow-wrap:anywhere;text-shadow:0 1px 4px #0005}
 .cia-eclipse .ce-nome{font:400 78px/1.02 ciaEclipse,"Edwardian Script ITC",cursive;font-size:var(--letra,16cqi);color:var(--titulo,#eee7de);text-wrap:balance}
 .cia-eclipse .ce-frase{font:italic 16px/1.4 Georgia,"Times New Roman",serif;font-size:clamp(14px,3.25cqi,18px);margin:2cqi auto 0;text-wrap:balance;letter-spacing:.02em}
