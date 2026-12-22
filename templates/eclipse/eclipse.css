@@ -1,0 +1,52 @@
+/* Eclipse · Code-IA · https://codes-ia-v2.tumblr.com/ */
+@font-face{font-family:ciaEclipse;src:url("great.woff") format("woff");font-display:swap}
+.cia-eclipse{
+  display:block;container:ciaE / inline-size;isolation:isolate;position:relative;
+  width:540px;max-width:100%;margin:6px auto;padding:0;border:0;background:none;
+  color:var(--frase,#ece1d5);text-align:center;line-height:1;letter-spacing:normal;
+  text-transform:none;white-space:normal;word-break:normal;overflow:visible;
+}
+.cia-eclipse span,.cia-eclipse a{display:block;position:relative;box-sizing:border-box;width:auto;height:auto;margin:0;padding:0;background:none;border:0;text-decoration:none;float:none}
+.cia-eclipse .ce-corpo{display:flex;align-items:center;justify-content:space-between}
+.cia-eclipse .ce-lua{flex:0 0 45%;aspect-ratio:1;isolation:isolate}
+.cia-eclipse .ce-lua:before,.cia-eclipse .ce-lua:after,.cia-eclipse .ce-foto:after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+.cia-eclipse .ce-lua:before{inset:15% 0;transform:rotate(39deg);border:1px solid color-mix(in srgb,currentColor 56%,transparent)}
+.cia-eclipse .ce-lua:after{inset:11% -1%;transform:rotate(-33deg);border:1px solid color-mix(in srgb,currentColor 38%,transparent);z-index:-1}
+.cia-eclipse .ce-foto{position:absolute;inset:12%;border-radius:50%;overflow:hidden;background:#131725;outline:1px solid currentColor;outline-offset:1px;box-shadow:0 0 12px #0005}
+.cia-eclipse .ce-foto:after{inset:0;box-shadow:inset 0 0 18px #01041870;border:1px solid #fff7}
+.cia-eclipse .ce-foto img{display:block!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:cover!important;object-position:var(--foco,50% 50%)!important;border:0!important;outline:none!important;padding:0!important;margin:0!important;box-shadow:none!important;border-radius:50%!important;float:none!important}
+.cia-eclipse .ce-par{position:absolute;inset:0;pointer-events:none;filter:drop-shadow(0px 1px 1px #000b)}
+.cia-eclipse .ce-par:before,.cia-eclipse .ce-par:after{
+  --pele:url("serpente.webp");content:"";position:absolute;inset:0 0 50%;
+  background:var(--serpente1,#eadcca) var(--pele) center/100% 100% no-repeat;
+  background-blend-mode:hard-light;-webkit-mask:var(--pele) center/100% 100% no-repeat;mask:var(--pele) center/100% 100% no-repeat;
+  transform-origin:50% 100%;animation:ce-serpente 26s linear infinite,ce-ondula 5s ease-in-out infinite alternate;
+  --inicio:-52deg;--fim:308deg;--raio:1;--espelho:1;transform:rotate(var(--inicio)) scale(var(--espelho),var(--raio))
+}
+.cia-eclipse .ce-par:after{background-color:var(--serpente2,#142033);--inicio:206deg;--fim:-154deg;--raio:.87;--espelho:-.87;animation-duration:32s,4.3s;animation-delay:0s,-2s}
+@keyframes ce-serpente{from{transform:rotate(var(--inicio)) scale(var(--espelho),var(--raio))}to{transform:rotate(var(--fim)) scale(var(--espelho),var(--raio))}}
+@keyframes ce-ondula{from{scale:1 .975}to{scale:.976 1.026}}
+.cia-eclipse .ce-texto{flex:0 0 55%;min-width:0;padding:7% 2% 3% 1%;text-align:center;overflow-wrap:anywhere;text-shadow:0 1px 4px #0005}
+.cia-eclipse .ce-nome{font:400 78px/1.02 ciaEclipse,"Edwardian Script ITC",cursive;font-size:var(--letra,16cqi);color:var(--titulo,#eee7de);text-wrap:balance}
+.cia-eclipse .ce-frase{font:italic 16px/1.4 Georgia,"Times New Roman",serif;font-size:clamp(14px,3.25cqi,18px);margin:2cqi auto 0;text-wrap:balance;letter-spacing:.02em}
+.cia-eclipse a.ce-credito{width:fit-content;max-width:100%;margin:1.7cqi auto 0;color:inherit!important;font:500 8px/1.2 Arial,sans-serif!important;letter-spacing:.5em!important;text-transform:uppercase!important;text-decoration:none!important;opacity:.83}
+.cia-eclipse a.ce-credito:hover{opacity:1}
+.cia-eclipse .ce-fio{margin:0 -2% 0 -21%;height:6.3cqi;background:currentColor;mask:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMzAgMzYiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiPjxwYXRoIGQ9Ik0yIDZDNjggLTEwIDI1OCA2MiAzMjEgOSIgc3Ryb2tlLXdpZHRoPSIxLjEiLz48cGF0aCBkPSJNOSAzQzc3IDMyIDIyMyA0NSAzMTUgMTIiIHN0cm9rZS13aWR0aD0iLjYiLz48cGF0aCBkPSJNMzYgMTNRODYgLTQgMTcyIDIwIiBzdHJva2Utd2lkdGg9Ii41Ii8+PC9nPjxnIGZpbGw9IndoaXRlIj48Y2lyY2xlIGN4PSI4NyIgY3k9IjE5LjEiIHI9IjEuNiIvPjxjaXJjbGUgY3g9IjI1NSIgY3k9IjI0IiByPSIxLjIiLz48cGF0aCBkPSJNNjQgM0w2NSAxM0w3NSAxNEw2NSAxNUw2NCAyNUw2MyAxNUw1MyAxNEw2MyAxM1oiLz48L2c+PC9zdmc+Cg==") center/100% 100% no-repeat;-webkit-mask:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMzAgMzYiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiPjxwYXRoIGQ9Ik0yIDZDNjggLTEwIDI1OCA2MiAzMjEgOSIgc3Ryb2tlLXdpZHRoPSIxLjEiLz48cGF0aCBkPSJNOSAzQzc3IDMyIDIyMyA0NSAzMTUgMTIiIHN0cm9rZS13aWR0aD0iLjYiLz48cGF0aCBkPSJNMzYgMTNRODYgLTQgMTcyIDIwIiBzdHJva2Utd2lkdGg9Ii41Ii8+PC9nPjxnIGZpbGw9IndoaXRlIj48Y2lyY2xlIGN4PSI4NyIgY3k9IjE5LjEiIHI9IjEuNiIvPjxjaXJjbGUgY3g9IjI1NSIgY3k9IjI0IiByPSIxLjIiLz48cGF0aCBkPSJNNjQgM0w2NSAxM0w3NSAxNEw2NSAxNUw2NCAyNUw2MyAxNUw1MyAxNEw2MyAxM1oiLz48L2c+PC9zdmc+Cg==") center/100% 100% no-repeat;pointer-events:none;position:relative;z-index:0}
+.cia-eclipse .ce-lua .ce-ponto,.cia-eclipse .ce-texto .ce-ponto{position:absolute;width:5.6cqi;aspect-ratio:1;top:14%;right:5%;pointer-events:none;filter:drop-shadow(0 0 3px currentColor);animation:ce-luz 3.7s ease-in-out infinite alternate}
+.cia-eclipse .ce-ponto:before,.cia-eclipse .ce-ponto:after{content:"";position:absolute;inset:0;background:currentColor;clip-path:polygon(50% 0,54% 45%,100% 50%,54% 55%,50% 100%,46% 55%,0 50%,46% 45%)}
+.cia-eclipse .ce-ponto:after{transform:rotate(45deg) scale(.66)}
+.cia-eclipse .ce-lua .ce-ponto:last-child{top:79%;left:9%;width:3.2cqi;animation-delay:-1.8s}
+.cia-eclipse .ce-texto .ce-ponto{top:auto;bottom:6.8cqi;right:3%;width:4.8cqi;animation-delay:-2.3s}
+@keyframes ce-luz{0%{opacity:.42;transform:scale(.72)}85%,100%{opacity:1;transform:scale(1.05)}}
+@container ciaE (max-width:395px){
+ .cia-eclipse .ce-corpo{flex-direction:column}
+ .cia-eclipse .ce-lua{width:58%;flex:none}
+ .cia-eclipse .ce-texto{width:94%;flex:none;padding:1% 4% 2%}
+ .cia-eclipse .ce-nome{font-size:calc(var(--letra,16cqi)*1.48)}
+ .cia-eclipse .ce-fio{margin:2cqi 0;height:9cqi}
+ .cia-eclipse .ce-texto .ce-ponto{bottom:10cqi;right:8%}
+}
+@media(prefers-reduced-motion:reduce){.cia-eclipse .ce-par:before,.cia-eclipse .ce-par:after,.cia-eclipse .ce-corpo .ce-ponto{animation:none}}
+.cia-eclipse .ce-lua{background:radial-gradient(circle at 15% 19%,currentColor 0 .6%,transparent .95%),radial-gradient(circle at 93.5% 31%,currentColor 0 .42%,transparent .73%),radial-gradient(circle at 9.5% 70%,currentColor 0 .38%,transparent .68%),radial-gradient(circle at 79% 84%,currentColor 0 .44%,transparent .76%)}
+.cia-eclipse .ce-nome{font-feature-settings:"init","fina"}
+.cia-eclipse .ce-nome:before{content:"";position:absolute;inset:0 -2% 0 -4%;background:currentColor;opacity:.73;pointer-events:none;mask:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjQgMjQiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiPjxwYXRoIGQ9Ik0wIDIzQzkgLTIgNDMgMTMgMjkgMThTMzEgLTUgMTAxIDdRMTMxIDEyIDE0NiAxMiIgc3Ryb2tlLXdpZHRoPSIuODUiLz48cGF0aCBkPSJNMTc1IDEyQzIxNiAxNSAyNDYgMjcgMjk5IDVRMjU4IDI3IDIwNyAxNloiIGZpbGw9IndoaXRlIiBzdHJva2Utd2lkdGg9Ii40Ii8+PC9nPjwvc3ZnPgo=") center bottom/100% 22% no-repeat;-webkit-mask:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjQgMjQiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiPjxwYXRoIGQ9Ik0wIDIzQzkgLTIgNDMgMTMgMjkgMThTMzEgLTUgMTAxIDdRMTMxIDEyIDE0NiAxMiIgc3Ryb2tlLXdpZHRoPSIuODUiLz48cGF0aCBkPSJNMTc1IDEyQzIxNiAxNSAyNDYgMjcgMjk5IDVRMjU4IDI3IDIwNyAxNloiIGZpbGw9IndoaXRlIiBzdHJva2Utd2lkdGg9Ii40Ii8+PC9nPjwvc3ZnPgo=") center bottom/100% 22% no-repeat}
