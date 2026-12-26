@@ -1,11 +1,11 @@
 .regeo{
- --vinho:#780d16;--papel:#f9edde;--traco:#790e16;--texto:#24170f;--pensamento:#604835;--luz:#fff9ed52;
+ --vinho:#780d16;--papel:#f9edde;--traco:#790e16;--texto:#24170f;--fala:#780d16; --pensamento:#604835; --outros:#644079;--luz:#fff9ed52;
  display:block;position:relative;isolation:isolate;container-type:inline-size;
  box-sizing:border-box;width:540px;max-width:100%;margin:0 auto;padding:0;
  background:transparent;color:var(--texto);text-align:left;text-shadow:none;letter-spacing:normal;text-transform:none;
  font:18px/1.5 Georgia,"Times New Roman",serif;overflow-wrap:anywhere;white-space:normal
 }
-.regeo.rg-preto{--vinho:#e6636d;--papel:#040304;--traco:#b23c4b;--texto:#f2e8dc;--pensamento:#dec2ae;--luz:#20070e47}
+.regeo.rg-preto{--vinho:#e6636d;--papel:#040304;--traco:#b23c4b;--texto:#f2e8dc;--fala:#e6636d; --pensamento:#dec2ae; --outros:#c3a4ec;--luz:#20070e47}
 .regeo *{box-sizing:border-box}
 .regeo .rg-box{position:absolute;inset:0;z-index:-1;border:1px solid;outline:1px solid;outline-offset:-7px;color:var(--traco);pointer-events:none;
  background:var(--papel);
@@ -25,10 +25,11 @@
 .regeo .rg-sub:empty{display:none}
 .regeo .rg-text{display:flow-root;margin:0;padding:5.5% max(31px,7.6%) 0;font:inherit;font-size:clamp(16px,3.45cqi,18px);text-align:justify;hyphens:auto}
 .regeo .rg-text:first-letter{float:left;color:var(--vinho);font:normal 3.8em/.82 "Times New Roman",serif;padding:.025em .065em 0 0}
-.regeo .rg-text :is(b,strong,f,o,i,em){background:none;color:var(--vinho);font:inherit;text-shadow:none;letter-spacing:normal}
-.regeo .rg-text br+br{line-height:.8}.regeo .rg-text :is(b,strong,f){font-weight:700}
-.regeo .rg-text :is(i,em,o){font-style:italic}
-.regeo .rg-text o{color:var(--pensamento)}
+.regeo .rg-text :is(b,strong,f,o,i,em){background:none;font:inherit;text-shadow:none;letter-spacing:normal}
+.regeo .rg-text br+br{line-height:.8}
+.regeo .rg-text :is(b,strong,f){color:var(--fala)!important;font-weight:700}
+.regeo .rg-text :is(i,em){color:var(--pensamento)!important;font-style:italic}
+.regeo .rg-text o{color:var(--outros)!important;font-weight:700}
 .regeo a.rg-sign{display:block;position:relative;z-index:1;margin:0 auto;width:88px;padding:0 0 10px;background:transparent;color:var(--texto)!important;font:600 9px/18px Arial,sans-serif;text-align:center;letter-spacing:.32em;text-indent:.32em;text-transform:uppercase;text-decoration:none!important}
 .regeo .rg-flecha{display:block!important;position:relative;width:89%;max-width:calc(100% - 46px);margin:5% auto 0;padding:0;border:0;line-height:0;background:transparent}
 .regeo .rg-flecha img{display:block!important;width:100%!important;max-width:100%!important;height:auto!important;margin:0!important;padding:0!important;border:0!important;box-shadow:none!important;opacity:1!important;visibility:visible!important}
