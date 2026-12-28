@@ -1,0 +1,200 @@
+/* Copyright 2015 the Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+ */
+@font-face{font-family:VidroIA;src:url('cormorant.woff2') format('woff2');font-display:swap}
+@font-face{font-family:VidroIA;src:url('cormorant-italico.woff2') format('woff2');font-style:italic;font-display:swap}
+.vd-post,.vd-sig{display:block;position:relative;max-width:100%;margin:16px auto;padding:0;container-type:inline-size;isolation:isolate;line-height:normal;text-indent:0;text-align:center;color:#f4efff;letter-spacing:normal;text-transform:none;white-space:normal;overflow-wrap:anywhere;box-sizing:border-box}
+.vd-post *,.vd-sig *{box-sizing:border-box}
+.vd-post{width:638px;--espelho:url('espelho.webp')}
+.vd-post .vd-moldura{position:relative;isolation:isolate;padding:26.8cqw 14.4% 25.6cqw;min-height:145cqw;display:flex;flex-direction:column;justify-content:center}
+.vd-post .vd-moldura:before{content:"";position:absolute;inset:81cqw 5.42% 58cqw;z-index:-3;background:url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4OTIgNTAwIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InMiIHgyPSIwIiB5Mj0iMTAwJSI+PHN0b3Agc3RvcC1jb2xvcj0iI2VlZDhmOSIvPjxzdG9wIG9mZnNldD0iLjI3IiBzdG9wLWNvbG9yPSIjODg2OTljIi8+PHN0b3Agb2Zmc2V0PSIuNSIgc3RvcC1jb2xvcj0iI2ZmZjFmZiIvPjxzdG9wIG9mZnNldD0iLjcyIiBzdG9wLWNvbG9yPSIjODA2NzhjIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZWVkOGY5Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI3MpIiBzdHJva2Utd2lkdGg9IjIuMiIgZD0iTTEgLTFWNTAxTTQ0IC0xVjUwMU0zIDAgQzMgMTA1IDQyIDE1MyA0MiAyNTAgUzMgMzk1IDMgNTAwIE00MiAwIEM0MiAxMDUgMyAxNTMgMyAyNTAgUzQyIDM5NSA0MiA1MDAiLz48cGF0aCBzdHJva2U9IiNhNjk4Y2UiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iLjgiIGQ9Ik02IC0xVjUwMU00MCAtMVY1MDEgTTcgMCBDNyAxMDUgNDUgMTU1IDQ1IDI1MCBTNyAzOTUgNyA1MDAgTTM4IDAgQzM4IDEwNSAwIDE1NSAwIDI1MCBTMzggMzk1IDM4IDUwMCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKC00IDIxOSkgc2NhbGUoLjUzIC42MikiPjxwYXRoIGZpbGw9IiNmZmY0ZmYiIGQ9Ik01MCAwTDUyIDQzTDY3IDMzTDU2IDQ4TDk2IDUwTDU2IDUyTDY3IDY3TDUyIDU2TDUwIDEwMEw0OCA1NkwzMyA2N0w0NCA1Mkw0IDUwTDQ0IDQ4TDMzIDMzTDQ4IDQzWiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg4OTIgMCkgc2NhbGUoLTEgMSkiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNzKSIgc3Ryb2tlLXdpZHRoPSIyLjIiIGQ9Ik0xIC0xVjUwMU00NCAtMVY1MDFNMyAwIEMzIDEwNSA0MiAxNTMgNDIgMjUwIFMzIDM5NSAzIDUwMCBNNDIgMCBDNDIgMTA1IDMgMTUzIDMgMjUwIFM0MiAzOTUgNDIgNTAwIi8+PHBhdGggc3Ryb2tlPSIjYTY5OGNlIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9Ii44IiBkPSJNNiAtMVY1MDFNNDAgLTFWNTAxIE03IDAgQzcgMTA1IDQ1IDE1NSA0NSAyNTAgUzcgMzk1IDcgNTAwIE0zOCAwIEMzOCAxMDUgMCAxNTUgMCAyNTAgUzM4IDM5NSAzOCA1MDAiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtNCAyMTkpIHNjYWxlKC41MyAuNjIpIj48cGF0aCBmaWxsPSIjZmZmNGZmIiBkPSJNNTAgMEw1MiA0M0w2NyAzM0w1NiA0OEw5NiA1MEw1NiA1Mkw2NyA2N0w1MiA1Nkw1MCAxMDBMNDggNTZMMzMgNjdMNDQgNTJMNCA1MEw0NCA0OEwzMyAzM0w0OCA0M1oiLz48L2c+PC9nPjwvc3ZnPg==') center top/100% 50cqw repeat-y,#050315}
+.vd-arco,.vd-base{position:absolute;left:0;width:100%;z-index:-2;pointer-events:none;background-image:var(--espelho);background-repeat:no-repeat;background-size:100% auto}
+.vd-arco{top:0;height:84.3cqw;mask-image:linear-gradient(black 96.4%,transparent)}
+.vd-base{bottom:0;height:60.4cqw;background-position:bottom;mask-image:linear-gradient(transparent,black 3.6%)}
+.vd-post .vd-titulo,.vd-sig .vd-nome{font:400 12.25cqw/1.01 VidroIA,Georgia,serif;letter-spacing:-.052em;padding:0 .08em .08em;color:#ded0ff;background:linear-gradient(172deg,#bca3e4 4%,#fff5ff 38%,#b8a1e1 60%,#ffefff 74%,#b58af6 98%) 0 0/100% 110%;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 .25em #aa70ee45);text-wrap:balance;font-feature-settings:"ss01","dlig"}
+.vd-post .vd-titulo:first-letter,.vd-sig .vd-nome:first-letter{font-style:italic;font-size:1.12em}
+.vd-post .vd-divisor,.vd-sig .vd-nome:after{display:block;content:"";width:79%;height:3.8cqw;margin:-.9cqw auto .7cqw;background:url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMjAgMjQiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPjxwYXRoIGZpbGw9IiNkZWM2ZWUiIGQ9Ik0wIDEyTDE2MCAxMUwzMjAgMTJMMTYwIDEzWiBNMTI2IDEyTDEzMSAxMEwxMzYgMTJMMTMxIDE0Wk0xODQgMTJMMTg5IDEwTDE5NCAxMkwxODkgMTRaIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQ4IDApIHNjYWxlKC4yNCkiPjxwYXRoIGZpbGw9IiNmZmY0ZmYiIGQ9Ik01MCAwTDUyIDQzTDY3IDMzTDU2IDQ4TDk2IDUwTDU2IDUyTDY3IDY3TDUyIDU2TDUwIDEwMEw0OCA1NkwzMyA2N0w0NCA1Mkw0IDUwTDQ0IDQ4TDMzIDMzTDQ4IDQzWiIvPjwvZz48L3N2Zz4=') center/100% 100% no-repeat}
+.vd-post .vd-lema,.vd-sig .vd-frase{font:italic 400 clamp(16px,4.15cqw,27px)/1.18 VidroIA,Georgia,serif;color:#e2c5fa;letter-spacing:.025em;text-wrap:balance}
+.vd-post .vd-conto{margin:4.1cqw 0 1.2cqw;text-align:justify;hyphens:auto;font:400 clamp(15px,3.04cqw,19px)/1.53 Georgia,"Times New Roman",serif;color:#f3edf9}
+.vd-post .vd-p{display:flow-root;padding:0;margin:0;text-align:inherit;line-height:inherit}
+.vd-post .vd-p+.vd-p{margin-top:.88em}
+.vd-post .vd-p.vd-inicial:first-child:first-letter{font:italic 400 3.85em/.83 VidroIA,Georgia,serif;float:left;color:#e5ceff;text-shadow:0 0 .24em #9661ff96;margin:.04em .12em 0 -.035em}
+.vd-post .vd-p b,.vd-post .vd-p i,.vd-post .vd-p o{background:none;font:inherit;letter-spacing:inherit;text-transform:none;text-decoration:none}
+.vd-post .vd-p b{color:var(--falas,#dfaaf9);font-weight:bold}
+.vd-post .vd-p i{color:var(--pensamentos,#a8c7ff);font-style:italic}
+.vd-post .vd-p o{color:var(--outros,#efc6ed);font-style:italic}
+.vd-post a.vd-credito,.vd-sig a.vd-credito{margin:0;padding:0;background:none;text-decoration:none;text-transform:none;letter-spacing:.1em;color:#ccbedf;font:italic 12px/1.3 Georgia,serif;opacity:.8}
+.vd-post a.vd-credito{position:absolute;bottom:7.55cqw;right:15.75%;font-size:clamp(9px,1.85cqw,12px)}
+.vd-sig a.vd-credito{display:inline-block;margin:5px auto 0;font-size:10px;color:#a68ebf}
+.vd-post a.vd-credito:hover,.vd-sig a.vd-credito:hover{opacity:1;text-decoration:underline}
+.vd-sig{width:566px}
+.vd-sig .vd-faixa{position:relative;width:100%;min-height:37cqw;background:#09051b url('moldura.webp') center/100% 100% no-repeat;isolation:isolate;display:flex;align-items:center;overflow:hidden}
+.vd-sig .vd-foto,.vd-sig .vd-reflexo{position:absolute;inset:0;pointer-events:none;clip-path:polygon(20.3% 1.3%,51.8% 1.3%,60.7% 9.2%,59.8% 13.5%,53.4% 21.5%,50.1% 44.1%,44% 71.8%,31% 98.5%,16.5% 98.5%,13% 91%,11.5% 98%,9.8% 98%,8.2% 91%,6.8% 92%,7.9% 98%,4.4% 95%,4.4% 83%,3.2% 77%,4.8% 65%,7.6% 50%,11.2% 18%)}
+.vd-sig .vd-foto:empty:before{content:'';display:block;position:absolute;inset:0 auto 0 0;width:62%;height:100%;background:url('iris.webp') var(--x,50%) var(--y,43%)/cover no-repeat}
+.vd-sig .vd-foto img{position:absolute!important;inset:0!important;display:block!important;width:62%!important;height:100%!important;object-fit:cover!important;object-position:var(--x,50%) var(--y,43%)!important;max-width:none!important;max-height:none!important;min-width:0!important;min-height:0!important;box-sizing:border-box!important;transform:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:0!important;margin:0!important}
+.vd-sig .vd-reflexo{background:linear-gradient(115deg,transparent 20%,#eccfff1c 27%,#e1dbff66 28%,#c7bbff24 30%,transparent 39%) 100% 0/300% 100%;mix-blend-mode:screen;animation:vdPassa 10s infinite ease-in-out}
+.vd-sig .vd-autor{position:relative;width:43%;margin:0 6% 0 auto;padding:4.6cqw 0}
+.vd-sig .vd-nome{font-size:var(--nome,14cqw);font-style:italic;letter-spacing:-.03em;line-height:.98;padding:.1em .04em .06em}
+.vd-sig .vd-nome:after{width:85%;margin:.65cqw auto 0;height:2.9cqw}
+.vd-sig .vd-frase{font-size:clamp(11px,3.42cqw,20px);letter-spacing:.07em;width:93%;margin:0 auto}
+.vd-sig .vd-nome:empty,.vd-post .vd-lema:empty,.vd-post .vd-titulo:empty{display:none}
+.vd-arco:after,.vd-arco:before,.vd-base:before,.vd-faixa:after,.vd-faixa:before{content:"";pointer-events:none;position:absolute;left:50%;top:9%;width:14cqw;height:14cqw;transform:translate(-50%,-50%);background:url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIj48ZGVmcz48cmFkaWFsR3JhZGllbnQgaWQ9ImEiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiLz48c3RvcCBvZmZzZXQ9Ii4yNCIgc3RvcC1jb2xvcj0iI2U4YjRmZiIgc3RvcC1vcGFjaXR5PSIuNTQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNhNzZiZmYiIHN0b3Atb3BhY2l0eT0iMCIvPjwvcmFkaWFsR3JhZGllbnQ+PC9kZWZzPjxjaXJjbGUgY3g9IjUwIiBjeT0iNTAiIHI9IjUwIiBmaWxsPSJ1cmwoI2EpIi8+PHBhdGggZmlsbD0iI2ZmZjRmZiIgZD0iTTUwIDBMNTIgNDNMNjcgMzNMNTYgNDhMOTYgNTBMNTYgNTJMNjcgNjdMNTIgNTZMNTAgMTAwTDQ4IDU2TDMzIDY3TDQ0IDUyTDQgNTBMNDQgNDhMMzMgMzNMNDggNDNaIi8+PC9zdmc+') center/contain no-repeat;animation:vdEstrela 4.7s infinite alternate ease-in-out;mix-blend-mode:screen}
+.vd-arco:after{left:64%;top:15%;width:9cqw;animation-delay:-3s}
+.vd-base:before{top:66.7%;animation-delay:-1.6s;width:11cqw}
+.vd-base:after{position:absolute;content:"";bottom:6cqw;left:28%;width:44%;height:10cqw;background:radial-gradient(ellipse,#d5a6ff85,transparent 68%);animation:vdOnda 5s ease-in-out infinite alternate;mix-blend-mode:screen}
+.vd-faixa:before{left:93%;top:44.8%;width:8cqw;height:8cqw;animation-delay:-3.2s}
+.vd-faixa:after{left:64%;top:10%;width:6cqw;height:6cqw}
+@keyframes vdEstrela{0%,18%{opacity:.09;scale:1}68%,100%{opacity:.8;filter:drop-shadow(0 0 3px #c897ff)}}
+@keyframes vdOnda{from{transform:scaleX(.5);opacity:.2}to{transform:scaleX(1.2);opacity:1}}
+@keyframes vdPassa{0%,12%{background-position:100% 0}58%,100%{background-position:0% 0}}
+.vd-pausa *,.vd-pausa *:before,.vd-pausa *:after{animation:none!important}
+
+@container(max-width:430px){.vd-post .vd-conto{text-align:left}.vd-sig .vd-frase{letter-spacing:.02em}}
+.vd-post a.vd-credito{right:16%;bottom:21.3cqw;font-size:clamp(8px,1.7cqw,11px);letter-spacing:0;text-shadow:0 0 3px #0c0920}
+.vd-post .vd-moldura:after{content:"";position:absolute;inset:81cqw 5.42% 58cqw;z-index:-4;background:linear-gradient(to right,#b3a1bc 0 .2%,#050315 .2% .6%,#927699 .6% .72%,#050315 .72% 4.5%,#bcabc7 4.5% 4.65%,#050315 4.65% 4.85%,#ad97bf 4.85% 5.05%,#050315 5.05% 94.95%,#ad97bf 94.95% 95.15%,#050315 95.15% 95.35%,#bcabc7 95.35% 95.5%,#050315 95.5% 99.28%,#927699 99.28% 99.4%,#050315 99.4% 99.8%,#b3a1bc 99.8%)}
+.vd-post .vd-moldura:before{mask-image:linear-gradient(transparent,black min(8cqw,36%),black max(100% - 8cqw,64%),transparent)}
+.vd-post .vd-moldura{justify-content:flex-start}
+.vd-post .vd-conto{margin:auto 0;padding:4.1cqw 0 1.2cqw}
+
+.vd-sig .vd-foto img{background:#09051b}
+
+/* A tecelagem prateada percorre toda a altura real do post. */
+.vd-post,.vd-sig{--caco:url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MiAxMjIiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iLjc4IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIvPjxzdG9wIG9mZnNldD0iLjE2IiBzdG9wLWNvbG9yPSIjOTA4OWU5Ii8+PHN0b3Agb2Zmc2V0PSIuMzQiIHN0b3AtY29sb3I9IiMzNzI3NWMiLz48c3RvcCBvZmZzZXQ9Ii41NCIgc3RvcC1jb2xvcj0iI2NmYmJmOSIvPjxzdG9wIG9mZnNldD0iLjY5IiBzdG9wLWNvbG9yPSIjOGZhZmZmIi8+PHN0b3Agb2Zmc2V0PSIuNzgiIHN0b3AtY29sb3I9IiNmZWNlZWUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM3NzYxY2MiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48ZyBzdHJva2U9IiNmZmYzZmYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS13aWR0aD0iMS45Ij48cGF0aCBkPSJNNTAgMkw2OCA2OEwxNyAxMjBMMyA2N1oiIGZpbGw9InVybCgjZykiLz48cGF0aCBkPSJNNTAgMkw0NSA1Mkw2OCA2OFpNMTcgMTIwTDI2IDc5TDMgNjdaIiBmaWxsPSIjZGJmNGZmIiBmaWxsLW9wYWNpdHk9Ii41NiIvPjxwYXRoIGQ9Ik01MCAyTDI2IDc5TDE3IDEyMEw0NSA1MloiIGZpbGw9IiM2NDM4Y2EiIGZpbGwtb3BhY2l0eT0iLjE5IiBzdHJva2Utd2lkdGg9Ii44Ii8+PHBhdGggZD0iTTMgNjdMNDUgNTJMMjYgNzlMNjggNjgiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMS4xIi8+PHBhdGggZD0iTTQ1IDUyTDY4IDY4TDE3IDEyMFoiIGZpbGw9IiMzYTI5NmMiIGZpbGwtb3BhY2l0eT0iLjMiIHN0cm9rZS13aWR0aD0iMS4yIi8+PC9nPjxwYXRoIGQ9Ik0yOSA1N0w0MiA1NEwyNiA3NloiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIuNzMiLz48cGF0aCBmaWxsPSIjZjhlYmZmIiBkPSJNMTggNDdMMjIgNTdMMzIgNTZMMjMgNjBMMjEgNzFMMTkgNjFMMTEgNjBMMTkgNTdaIi8+PC9zdmc+');--fio:url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1OCA1NDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0ibCIgeDI9IjAiIHkyPSIxMDAlIj48c3RvcCBzdG9wLWNvbG9yPSIjYTE5YmU2Ii8+PHN0b3Agb2Zmc2V0PSIuMTEiIHN0b3AtY29sb3I9IiNmY2U2ZmYiLz48c3RvcCBvZmZzZXQ9Ii4yMSIgc3RvcC1jb2xvcj0iI2I0OThlZCIvPjxzdG9wIG9mZnNldD0iLjM1IiBzdG9wLWNvbG9yPSIjNzE2YmFmIi8+PHN0b3Agb2Zmc2V0PSIuNDYiIHN0b3AtY29sb3I9IiNmZmYiLz48c3RvcCBvZmZzZXQ9Ii41NiIgc3RvcC1jb2xvcj0iI2U1YzZmYSIvPjxzdG9wIG9mZnNldD0iLjcwIiBzdG9wLWNvbG9yPSIjOGY3YmM2Ii8+PHN0b3Agb2Zmc2V0PSIuODEiIHN0b3AtY29sb3I9IiNlY2M5ZmYiLz48c3RvcCBvZmZzZXQ9Ii45IiBzdG9wLWNvbG9yPSIjZmZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYTE5YmU2Ii8+PC9saW5lYXJHcmFkaWVudD48cmFkaWFsR3JhZGllbnQgaWQ9ImIiPjxzdG9wIHN0b3AtY29sb3I9IndoaXRlIi8+PHN0b3Agb2Zmc2V0PSIuMTUiIHN0b3AtY29sb3I9IiNkYmI0ZmYiIHN0b3Atb3BhY2l0eT0iLjk1Ii8+PHN0b3Agb2Zmc2V0PSIuNSIgc3RvcC1jb2xvcj0iI2I4NjFmZiIgc3RvcC1vcGFjaXR5PSIuNDUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM3NTQ4ZWUiIHN0b3Atb3BhY2l0eT0iMCIvPjwvcmFkaWFsR3JhZGllbnQ+PC9kZWZzPjxnIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+PHBhdGggc3Ryb2tlPSIjOTI1M2UyIiBzdHJva2Utb3BhY2l0eT0iLjE4IiBzdHJva2Utd2lkdGg9IjEyIiBkPSJNNDggLTJDNDggMTQxIDkgMTYwIDkgMjcwUzQ4IDM5NyA0OCA1NDIiLz48cGF0aCBzdHJva2U9InVybCgjbCkiIHN0cm9rZS13aWR0aD0iMi43IiBkPSJNNDggLTJDNDggMTQxIDkgMTYwIDkgMjcwUzQ4IDM5NyA0OCA1NDIgTTEwIC0yQzEwIDE0MSA0OSAxNjAgNDkgMjcwUzEwIDM5NyAxMCA1NDIiLz48cGF0aCBzdHJva2U9IiNlZGQ3ZmYiIHN0cm9rZS13aWR0aD0iMS4yIiBkPSJNNDMgLTJDNDMgMTMwIDUgMTY1IDUgMjcwUzQzIDQwNyA0MyA1NDIgTTE1IC0yQzE1IDEzMCA1MyAxNjUgNTMgMjcwUzE1IDQwNyAxNSA1NDIiLz48cGF0aCBzdHJva2U9IiNiZjllZmEiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWRhc2hhcnJheT0iMSAxMiIgZD0iTTI5IC0xVjU0MSIvPjwvZz48ZWxsaXBzZSBjeD0iMjkiIGN5PSIyNzAiIHJ4PSIyOSIgcnk9IjUwIiBmaWxsPSJ1cmwoI2IpIi8+PHBhdGggZD0iTTI5IDIyNVEyOCAyNjggNiAyNzBRMjggMjcyIDI5IDMxNVEzMCAyNzIgNTIgMjcwUTMwIDI2OCAyOSAyMjUiIGZpbGw9IiNmZmY2ZmYiLz48cGF0aCBkPSJNMjkgMjQ1TDQwIDI3MEwyOSAyOTVMMTggMjcwWiIgc3Ryb2tlPSIjZmZmMmZmIiBzdHJva2Utd2lkdGg9IjEuNCIgZmlsbD0ibm9uZSIvPjwvc3ZnPg==');--trama:url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NDAgNTgiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDU0MCAwKSByb3RhdGUoOTApIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImwiIHgyPSIwIiB5Mj0iMTAwJSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ExOWJlNiIvPjxzdG9wIG9mZnNldD0iLjExIiBzdG9wLWNvbG9yPSIjZmNlNmZmIi8+PHN0b3Agb2Zmc2V0PSIuMjEiIHN0b3AtY29sb3I9IiNiNDk4ZWQiLz48c3RvcCBvZmZzZXQ9Ii4zNSIgc3RvcC1jb2xvcj0iIzcxNmJhZiIvPjxzdG9wIG9mZnNldD0iLjQ2IiBzdG9wLWNvbG9yPSIjZmZmIi8+PHN0b3Agb2Zmc2V0PSIuNTYiIHN0b3AtY29sb3I9IiNlNWM2ZmEiLz48c3RvcCBvZmZzZXQ9Ii43MCIgc3RvcC1jb2xvcj0iIzhmN2JjNiIvPjxzdG9wIG9mZnNldD0iLjgxIiBzdG9wLWNvbG9yPSIjZWNjOWZmIi8+PHN0b3Agb2Zmc2V0PSIuOSIgc3RvcC1jb2xvcj0iI2ZmZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ExOWJlNiIvPjwvbGluZWFyR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJiIj48c3RvcCBzdG9wLWNvbG9yPSJ3aGl0ZSIvPjxzdG9wIG9mZnNldD0iLjE1IiBzdG9wLWNvbG9yPSIjZGJiNGZmIiBzdG9wLW9wYWNpdHk9Ii45NSIvPjxzdG9wIG9mZnNldD0iLjUiIHN0b3AtY29sb3I9IiNiODYxZmYiIHN0b3Atb3BhY2l0eT0iLjQ1Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNzU0OGVlIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48ZyBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxwYXRoIHN0cm9rZT0iIzkyNTNlMiIgc3Ryb2tlLW9wYWNpdHk9Ii4xOCIgc3Ryb2tlLXdpZHRoPSIxMiIgZD0iTTQ4IC0yQzQ4IDE0MSA5IDE2MCA5IDI3MFM0OCAzOTcgNDggNTQyIi8+PHBhdGggc3Ryb2tlPSJ1cmwoI2wpIiBzdHJva2Utd2lkdGg9IjIuNyIgZD0iTTQ4IC0yQzQ4IDE0MSA5IDE2MCA5IDI3MFM0OCAzOTcgNDggNTQyIE0xMCAtMkMxMCAxNDEgNDkgMTYwIDQ5IDI3MFMxMCAzOTcgMTAgNTQyIi8+PHBhdGggc3Ryb2tlPSIjZWRkN2ZmIiBzdHJva2Utd2lkdGg9IjEuMiIgZD0iTTQzIC0yQzQzIDEzMCA1IDE2NSA1IDI3MFM0MyA0MDcgNDMgNTQyIE0xNSAtMkMxNSAxMzAgNTMgMTY1IDUzIDI3MFMxNSA0MDcgMTUgNTQyIi8+PHBhdGggc3Ryb2tlPSIjYmY5ZWZhIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1kYXNoYXJyYXk9IjEgMTIiIGQ9Ik0yOSAtMVY1NDEiLz48L2c+PGVsbGlwc2UgY3g9IjI5IiBjeT0iMjcwIiByeD0iMjkiIHJ5PSI1MCIgZmlsbD0idXJsKCNiKSIvPjxwYXRoIGQ9Ik0yOSAyMjVRMjggMjY4IDYgMjcwUTI4IDI3MiAyOSAzMTVRMzAgMjcyIDUyIDI3MFEzMCAyNjggMjkgMjI1IiBmaWxsPSIjZmZmNmZmIi8+PHBhdGggZD0iTTI5IDI0NUw0MCAyNzBMMjkgMjk1TDE4IDI3MFoiIHN0cm9rZT0iI2ZmZjJmZiIgc3Ryb2tlLXdpZHRoPSIxLjQiIGZpbGw9Im5vbmUiLz48L2c+PC9zdmc+')}
+.vd-post .vd-moldura:before{display:none}
+.vd-post .vd-corrente,.vd-sig .vd-corrente,.vd-post .vd-astros,.vd-post .vd-lago,.vd-sig .vd-corte,.vd-post .vd-cristal,.vd-sig .vd-cristal{display:block;position:absolute;pointer-events:none;user-select:none;padding:0;margin:0;border:none}
+.vd-post .vd-corrente{inset:36cqw 0 20cqw;z-index:-1;mask-image:linear-gradient(transparent,#000 9cqw,#000 calc(100% - 10cqw),transparent)}
+.vd-corrente:before,.vd-corrente:after{content:'';display:block;position:absolute}
+.vd-post .vd-corrente:before,.vd-post .vd-corrente:after{width:5.5%;top:0;bottom:0;left:4.96%;background:var(--fio) center top/100% 54cqw repeat-y;animation:vdTrama 8s linear infinite}
+.vd-post .vd-corrente:after{left:auto;right:4.96%;animation-direction:reverse;animation-delay:-2s}
+@keyframes vdTrama{from{background-position:50% 0}to{background-position:50% 54cqw}}
+.vd-sig .vd-faixa{overflow:visible}
+.vd-sig .vd-corrente{inset:0;z-index:1;mask-image:linear-gradient(90deg,transparent 1%,#000 10%,#000 90%,transparent 99%)}
+.vd-sig .vd-corrente:before,.vd-sig .vd-corrente:after{height:3.4cqw;left:0;right:0;top:-1.2cqw;background:var(--trama) left center/47cqw 100% repeat-x;animation:vdFio 8s linear infinite}
+.vd-sig .vd-corrente:after{top:auto;bottom:-1.2cqw;animation-direction:reverse;animation-delay:-4s}
+@keyframes vdFio{from{background-position:0 50%}to{background-position:47cqw 50%}}
+.vd-post .vd-astros{z-index:-1;top:0;left:20%;width:60%;height:26cqw;overflow:hidden;mask-image:linear-gradient(transparent 0%,black 21%,black 51%,transparent 99%)}
+.vd-astros:before{content:'';position:absolute;height:49cqw;width:49cqw;top:.4cqw;left:5.5cqw;background:url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MDAgNTAwIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIj48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNlNGJmZmYiIHN0cm9rZS13aWR0aD0iLjgiPjxjaXJjbGUgY3g9IjI1MCIgY3k9IjI1MCIgcj0iMjM5IiBzdHJva2UtZGFzaGFycmF5PSIxIDciLz48Y2lyY2xlIGN4PSIyNTAiIGN5PSIyNTAiIHI9IjIyNCIgc3Ryb2tlLWRhc2hhcnJheT0iNTQgMTggMiA0IDcgMi45NjUiLz48Y2lyY2xlIGN4PSIyNTAiIGN5PSIyNTAiIHI9IjI0OCIgc3Ryb2tlLXdpZHRoPSIuNSIvPjxnIHRyYW5zZm9ybT0icm90YXRlKDAgMjUwIDI1MCkiPjxwYXRoIGQ9Ik0yNTAgMkwyNTQgMTdMMjUwIDMwTDI0NiAxN1oiIGZpbGw9IiNiNTkwZmYiIGZpbGwtb3BhY2l0eT0iLjM3Ii8+PHBhdGggZD0iTTI1MCA2VjQ1Ii8+PC9nPjxnIHRyYW5zZm9ybT0icm90YXRlKDE1IDI1MCAyNTApIj48cGF0aCBkPSJNMjUwIDJMMjU0IDE3TDI1MCAzMEwyNDYgMTdaIiBmaWxsPSIjYjU5MGZmIiBmaWxsLW9wYWNpdHk9Ii4zNyIvPjxwYXRoIGQ9Ik0yNTAgNlY0NSIvPjwvZz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgzMCAyNTAgMjUwKSI+PHBhdGggZD0iTTI1MCAyTDI1NCAxN0wyNTAgMzBMMjQ2IDE3WiIgZmlsbD0iI2I1OTBmZiIgZmlsbC1vcGFjaXR5PSIuMzciLz48cGF0aCBkPSJNMjUwIDZWNDUiLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoNDUgMjUwIDI1MCkiPjxwYXRoIGQ9Ik0yNTAgMkwyNTQgMTdMMjUwIDMwTDI0NiAxN1oiIGZpbGw9IiNiNTkwZmYiIGZpbGwtb3BhY2l0eT0iLjM3Ii8+PHBhdGggZD0iTTI1MCA2VjQ1Ii8+PC9nPjxnIHRyYW5zZm9ybT0icm90YXRlKDYwIDI1MCAyNTApIj48cGF0aCBkPSJNMjUwIDJMMjU0IDE3TDI1MCAzMEwyNDYgMTdaIiBmaWxsPSIjYjU5MGZmIiBmaWxsLW9wYWNpdHk9Ii4zNyIvPjxwYXRoIGQ9Ik0yNTAgNlY0NSIvPjwvZz48ZyB0cmFuc2Zvcm09InJvdGF0ZSg3NSAyNTAgMjUwKSI+PHBhdGggZD0iTTI1MCAyTDI1NCAxN0wyNTAgMzBMMjQ2IDE3WiIgZmlsbD0iI2I1OTBmZiIgZmlsbC1vcGFjaXR5PSIuMzciLz48cGF0aCBkPSJNMjUwIDZWNDUiLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoOTAgMjUwIDI1MCkiPjxwYXRoIGQ9Ik0yNTAgMkwyNTQgMTdMMjUwIDMwTDI0NiAxN1oiIGZpbGw9IiNiNTkwZmYiIGZpbGwtb3BhY2l0eT0iLjM3Ii8+PHBhdGggZD0iTTI1MCA2VjQ1Ii8+PC9nPjxnIHRyYW5zZm9ybT0icm90YXRlKDEwNSAyNTAgMjUwKSI+PHBhdGggZD0iTTI1MCAyTDI1NCAxN0wyNTAgMzBMMjQ2IDE3WiIgZmlsbD0iI2I1OTBmZiIgZmlsbC1vcGFjaXR5PSIuMzciLz48cGF0aCBkPSJNMjUwIDZWNDUiLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoMTIwIDI1MCAyNTApIj48cGF0aCBkPSJNMjUwIDJMMjU0IDE3TDI1MCAzMEwyNDYgMTdaIiBmaWxsPSIjYjU5MGZmIiBmaWxsLW9wYWNpdHk9Ii4zNyIvPjxwYXRoIGQ9Ik0yNTAgNlY0NSIvPjwvZz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgxMzUgMjUwIDI1MCkiPjxwYXRoIGQ9Ik0yNTAgMkwyNTQgMTdMMjUwIDMwTDI0NiAxN1oiIGZpbGw9IiNiNTkwZmYiIGZpbGwtb3BhY2l0eT0iLjM3Ii8+PHBhdGggZD0iTTI1MCA2VjQ1Ii8+PC9nPjxnIHRyYW5zZm9ybT0icm90YXRlKDE1MCAyNTAgMjUwKSI+PHBhdGggZD0iTTI1MCAyTDI1NCAxN0wyNTAgMzBMMjQ2IDE3WiIgZmlsbD0iI2I1OTBmZiIgZmlsbC1vcGFjaXR5PSIuMzciLz48cGF0aCBkPSJNMjUwIDZWNDUiLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoMTY1IDI1MCAyNTApIj48cGF0aCBkPSJNMjUwIDJMMjU0IDE3TDI1MCAzMEwyNDYgMTdaIiBmaWxsPSIjYjU5MGZmIiBmaWxsLW9wYWNpdHk9Ii4zNyIvPjxwYXRoIGQ9Ik0yNTAgNlY0NSIvPjwvZz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgxODAgMjUwIDI1MCkiPjxwYXRoIGQ9Ik0yNTAgMkwyNTQgMTdMMjUwIDMwTDI0NiAxN1oiIGZpbGw9IiNiNTkwZmYiIGZpbGwtb3BhY2l0eT0iLjM3Ii8+PHBhdGggZD0iTTI1MCA2VjQ1Ii8+PC9nPjxnIHRyYW5zZm9ybT0icm90YXRlKDE5NSAyNTAgMjUwKSI+PHBhdGggZD0iTTI1MCAyTDI1NCAxN0wyNTAgMzBMMjQ2IDE3WiIgZmlsbD0iI2I1OTBmZiIgZmlsbC1vcGFjaXR5PSIuMzciLz48cGF0aCBkPSJNMjUwIDZWNDUiLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoMjEwIDI1MCAyNTApIj48cGF0aCBkPSJNMjUwIDJMMjU0IDE3TDI1MCAzMEwyNDYgMTdaIiBmaWxsPSIjYjU5MGZmIiBmaWxsLW9wYWNpdHk9Ii4zNyIvPjxwYXRoIGQ9Ik0yNTAgNlY0NSIvPjwvZz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgyMjUgMjUwIDI1MCkiPjxwYXRoIGQ9Ik0yNTAgMkwyNTQgMTdMMjUwIDMwTDI0NiAxN1oiIGZpbGw9IiNiNTkwZmYiIGZpbGwtb3BhY2l0eT0iLjM3Ii8+PHBhdGggZD0iTTI1MCA2VjQ1Ii8+PC9nPjxnIHRyYW5zZm9ybT0icm90YXRlKDI0MCAyNTAgMjUwKSI+PHBhdGggZD0iTTI1MCAyTDI1NCAxN0wyNTAgMzBMMjQ2IDE3WiIgZmlsbD0iI2I1OTBmZiIgZmlsbC1vcGFjaXR5PSIuMzciLz48cGF0aCBkPSJNMjUwIDZWNDUiLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoMjU1IDI1MCAyNTApIj48cGF0aCBkPSJNMjUwIDJMMjU0IDE3TDI1MCAzMEwyNDYgMTdaIiBmaWxsPSIjYjU5MGZmIiBmaWxsLW9wYWNpdHk9Ii4zNyIvPjxwYXRoIGQ9Ik0yNTAgNlY0NSIvPjwvZz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgyNzAgMjUwIDI1MCkiPjxwYXRoIGQ9Ik0yNTAgMkwyNTQgMTdMMjUwIDMwTDI0NiAxN1oiIGZpbGw9IiNiNTkwZmYiIGZpbGwtb3BhY2l0eT0iLjM3Ii8+PHBhdGggZD0iTTI1MCA2VjQ1Ii8+PC9nPjxnIHRyYW5zZm9ybT0icm90YXRlKDI4NSAyNTAgMjUwKSI+PHBhdGggZD0iTTI1MCAyTDI1NCAxN0wyNTAgMzBMMjQ2IDE3WiIgZmlsbD0iI2I1OTBmZiIgZmlsbC1vcGFjaXR5PSIuMzciLz48cGF0aCBkPSJNMjUwIDZWNDUiLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoMzAwIDI1MCAyNTApIj48cGF0aCBkPSJNMjUwIDJMMjU0IDE3TDI1MCAzMEwyNDYgMTdaIiBmaWxsPSIjYjU5MGZmIiBmaWxsLW9wYWNpdHk9Ii4zNyIvPjxwYXRoIGQ9Ik0yNTAgNlY0NSIvPjwvZz48ZyB0cmFuc2Zvcm09InJvdGF0ZSgzMTUgMjUwIDI1MCkiPjxwYXRoIGQ9Ik0yNTAgMkwyNTQgMTdMMjUwIDMwTDI0NiAxN1oiIGZpbGw9IiNiNTkwZmYiIGZpbGwtb3BhY2l0eT0iLjM3Ii8+PHBhdGggZD0iTTI1MCA2VjQ1Ii8+PC9nPjxnIHRyYW5zZm9ybT0icm90YXRlKDMzMCAyNTAgMjUwKSI+PHBhdGggZD0iTTI1MCAyTDI1NCAxN0wyNTAgMzBMMjQ2IDE3WiIgZmlsbD0iI2I1OTBmZiIgZmlsbC1vcGFjaXR5PSIuMzciLz48cGF0aCBkPSJNMjUwIDZWNDUiLz48L2c+PGcgdHJhbnNmb3JtPSJyb3RhdGUoMzQ1IDI1MCAyNTApIj48cGF0aCBkPSJNMjUwIDJMMjU0IDE3TDI1MCAzMEwyNDYgMTdaIiBmaWxsPSIjYjU5MGZmIiBmaWxsLW9wYWNpdHk9Ii4zNyIvPjxwYXRoIGQ9Ik0yNTAgNlY0NSIvPjwvZz48L2c+PC9zdmc+') center/100% 100%;animation:vdCoroa 8s linear infinite;opacity:.64}
+@keyframes vdCoroa{to{transform:rotate(45deg)}}
+.vd-post .vd-lago{z-index:-1;bottom:6.2cqw;left:27%;width:46%;height:10cqw}
+.vd-lago:before,.vd-lago:after{content:"";position:absolute;inset:0;border-radius:50%;border:1.5px solid #efdcff;box-shadow:0 0 8px #c184ff,inset 0 0 6px #e5aaff;animation:vdAgua 4s cubic-bezier(.21,.58,.56,.99) infinite}
+.vd-lago:after{animation-delay:-2s}
+@keyframes vdAgua{0%{transform:scale(.07,.08);opacity:0}17%{opacity:1}100%{transform:scale(1.03,.94);opacity:0}}
+.vd-sig .vd-corte{height:100%;top:0;left:32%;width:30%;z-index:1;background:linear-gradient(120deg,transparent 36%,#a883ff66 44%,#fffaff 50%,#cc86ff99 54%,transparent 65%) 0 0/300% 100%;clip-path:polygon(97% 6%,90% 22%,62% 46%,45% 68%,22% 97%,0 98%,38% 70%,59% 45%,71% 21%);animation:vdLapidar 4s ease-in-out infinite alternate}
+@keyframes vdLapidar{to{background-position:100% 0}}
+.vd-post .vd-cristal,.vd-sig .vd-cristal{z-index:2;width:var(--tam);height:calc(var(--tam)*1.66);top:var(--top,auto);bottom:var(--bot,auto);left:var(--pos);filter:drop-shadow(0 0 .65cqw #9c6dff8c);animation:vdDeriva var(--ciclo,8s) var(--atraso,0s) infinite cubic-bezier(.42,0,.58,1)}
+.vd-cristal:before,.vd-cristal:after{content:"";position:absolute;inset:0;display:block}
+.vd-cristal:before{background:var(--caco) center/100% 100% no-repeat}
+.vd-cristal:after{background:linear-gradient(125deg,transparent 35%,#cddfff99 43%,#fff 48%,#ffd8fa 51%,transparent 59%) 0 0/350% 100%;clip-path:polygon(69% 2%,94% 55%,24% 98%,4% 55%);animation:vdLapidar 2s var(--atraso,0s) infinite alternate ease-in-out}
+@keyframes vdDeriva{
+0%,100%{transform:perspective(48cqw) translate3d(0,0,0) rotateZ(var(--ang)) rotateY(-22deg) rotateX(14deg)}
+25%{transform:perspective(48cqw) translate3d(var(--dx),calc(var(--dy)*-.84),1.4cqw) rotateZ(calc(var(--ang) + 17deg)) rotateY(28deg) rotateX(-9deg)}
+50%{transform:perspective(48cqw) translate3d(calc(var(--dx)*.4),calc(var(--dy)*-1.5),0) rotateZ(calc(var(--ang) - 4deg)) rotateY(53deg) rotateX(20deg)}
+75%{transform:perspective(48cqw) translate3d(calc(var(--dx)*-.42),calc(var(--dy)*-.68),-1.5cqw) rotateZ(calc(var(--ang) - 23deg)) rotateY(9deg) rotateX(28deg)}}
+.vd-post .vd-a{--pos:3.9%;--top:24cqw;--tam:5.6cqw;--dy:7cqw;--dx:-2.1cqw;--ang:-33deg;--atraso:-.6s}
+.vd-post .vd-b{--pos:87.6%;--top:24cqw;--tam:5.4cqw;--dy:6.9cqw;--dx:2.6cqw;--ang:24deg;--atraso:-3.2s}
+.vd-post .vd-c{--pos:20%;--top:12cqw;--tam:2.8cqw;--dy:5.8cqw;--dx:-2.4cqw;--ang:22deg;--atraso:-1s}
+.vd-post .vd-d{--pos:72%;--top:14cqw;--tam:3.3cqw;--dy:5.2cqw;--dx:2cqw;--ang:-31deg;--atraso:-6s}
+.vd-post .vd-e{--pos:6%;--bot:14cqw;--tam:4.3cqw;--dy:6.4cqw;--dx:-1.9cqw;--ang:-24deg;--atraso:-4.7s}
+.vd-post .vd-f{--pos:90%;--bot:13cqw;--tam:4cqw;--dy:6cqw;--dx:1.4cqw;--ang:10deg;--atraso:-.25s}
+.vd-sig .vd-a{--pos:2.2%;--top:31%;--tam:5.9cqw;--dy:5.2cqw;--dx:-2.4cqw;--ang:12deg;--atraso:-.3s}
+.vd-sig .vd-b{--pos:49.3%;--top:31%;--tam:4.3cqw;--dy:5cqw;--dx:2.9cqw;--ang:18deg;--atraso:-5.4s}
+.vd-sig .vd-c{--pos:39%;--bot:.4cqw;--tam:5.2cqw;--dy:3.7cqw;--dx:2.7cqw;--ang:21deg;--atraso:-1.7s}
+.vd-sig .vd-d{--pos:94%;--bot:1cqw;--tam:4.6cqw;--dy:4.6cqw;--dx:.3cqw;--ang:17deg;--atraso:-4.7s}
+.vd-sig .vd-e{--pos:85%;--top:2.2cqw;--tam:2.6cqw;--dy:3cqw;--dx:3cqw;--ang:-25deg;--atraso:-2.3s}
+.vd-sig a.vd-credito{margin-top:2.1cqw}
+.vd-post .vd-arco:before,.vd-post .vd-arco:after,.vd-post .vd-base:before,.vd-sig .vd-faixa:before,.vd-sig .vd-faixa:after{animation-duration:2s}
+.vd-sig .vd-reflexo{animation-duration:8s}
+.vd-post .vd-base:after{animation-duration:4s}
+
+@media(prefers-reduced-motion:reduce){:is(.vd-post,.vd-sig):not(.vd-play) *,:is(.vd-post,.vd-sig):not(.vd-play) *:before,:is(.vd-post,.vd-sig):not(.vd-play) *:after{animation:none!important}}
